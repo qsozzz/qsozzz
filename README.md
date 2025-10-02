@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**qsozzz/qsozzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Senior Software Engineer | Startup Founder
 
-Here are some ideas to get you started:
+I'm a passionate backend engineer with a Master's in Computer Science from **York University**. I've worked with industry leaders like **Accenture** and **Salesforce**, and now I'm building the future with my own AI-powered marketplace startup.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack
+
+```text
+Backend:     Java • Golang • TypeScript/Node.js
+Databases:   MySQL • PostgreSQL • MongoDB
+AI/ML:       TensorFlow • PyTorch • OpenAI APIs
+Cloud:       AWS • Docker • Kubernetes
+```
+
+### 🎯 What I'm Up To
+
+- 🔨 Building a fully AI-based marketplace platform
+- 🤖 Integrating cutting-edge AI technologies into real-world applications
+- 📚 Exploring new ways to solve complex backend architecture challenges
+- 🌱 Continuously learning and experimenting with emerging technologies
+
+### 🏆 Experience Highlights
+
+- **Startup Founder** - Leading development of an AI-driven marketplace
+- **Salesforce** - Scaled backend systems serving millions of users
+- **Accenture** - Delivered enterprise solutions for Fortune 500 clients
+
+### 📫 Let's Connect
+
+I'm always open to interesting conversations about technology, startups, and AI!
+
+---
